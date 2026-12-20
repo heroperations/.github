@@ -1,0 +1,22 @@
+name: "Bug Report"
+description: "Report a bug to help us identify and fix issues."
+type: "Bug"
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: "Description"
+      description: "What happened, and what did you expect instead?"
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: "Steps to Reproduce"
+      value: |
+        1. Go to '...'
+
+  - type: textarea
+    attributes:
+      label: "Screenshots"
+      description: "If applicable, add screenshots to help explain the problem."
